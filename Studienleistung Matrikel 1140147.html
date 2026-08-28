@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Herbstmenüs für eine Veranstaltung">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Herbstimpressionen</title>
+
+
+    <!--<link rel="stylesheet" href="style.css">-->
+    <!--Möglicher Einbindungspunkt, sollte der css-code zwischen <style>
+    </>style> als File ausgelagert werden-->
+
+    <style>
+
+            /* Grundgestaltung der Seite */
+            body {
+                background: #f6efe3;
+                color: #4a2c12;
+                font-family: Arial, sans-serif;
+                margin: 60px;
+            }
+
+
+            header {
+                text-align: center;
+                margin-bottom: 80px;
+            }
+
+            h1 {
+                font-family: "Arial Black", sans-serif;
+                color: #8b4513;
+            }
+
+            h2{
+                font-weight: bold;
+            }
+
+            h3{
+                font-family: Georgia, "Times New Roman", serif;
+                color: #7a3f18;
+                text-align:center;
+                font-size: 24px;
+            }
+
+            h4 {
+                font-family: Georgia, "Times New Roman", serif;
+                color: #7a3f18;
+                text-align:center;
+                font-size: 20px;
+            }
+
+            main {
+                max-width: 1400px;
+                margin: 0 auto;
+                margin-bottom: 10px;
+            }
+
+            footer {
+                max-width: 1400px;
+                margin: 0 auto;
+                margin-top: 20px;
+                padding: 20px;
+                text-align: left;
+                border-top: 1px solid #8b4513;
+                font-size: 14px;
+            }
+
+            /* Grid für die drei Menüs, 3 Stück, Abstand zueinander 20px, unten 20px */
+            .menu-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+                margin-bottom: 30px;
+            }
+
+            /*Formatierungen der drei Grids */
+            .menu {
+                border: 1px solid #999;
+                border-radius: 60px;
+                padding: 20px;
+                background: #fff9f0;
+                font-family: Georgia, "Times New Roman", serif;
+            }
+
+            /*Sonderformatierungen für h3 und h4 innerhalb des Grids */
+            .menu h3 {
+                margin-bottom: 5px;
+            }
+
+            .menu h4 {
+                margin-top: 0;
+            }
+
+            /* Formatierungen gesamtes Formularfeld */
+            form {
+                background: white;
+                border: 1px solid #999;
+                border-radius: 10px;
+                padding: 20px;
+            }
+
+            fieldset {
+                border: 1px solid #8b4513;
+                border-radius: 6px;
+                margin: 20px 0;
+                padding: 15px;
+            }
+
+            /* Überschriften / Legenden */
+            legend {
+                font-weight: bold;
+                color: #7a3f18;
+            }
+
+
+            /* Textfelder */
+            input[type="text"],
+            textarea {
+                width: 100%;
+                max-width: 450px;
+                border: 1px solid #8b4513;
+                border-radius: 6px;
+                background-color: #fff9f0;
+                font-family: Arial, sans-serif;
+                font-size: 14px;
+                box-sizing: border-box;
+                padding: 8px;
+            }
+
+            textarea {
+                height: 80px;
+                resize: vertical;
+            }
+
+
+            /* Absende-Button */
+            input[type="submit"] {
+                background: #8b4513;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+
+            input[type="submit"]:hover {
+                background: #6b3410;
+            }
+
+
+            /* Darstellung für kleinere Bildschirme bis max 800px > Darstellung der Grids in einer Spalte */
+            @media (max-width: 800px) {
+
+                .menu-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+    <!--Header als semantisches Strukturelement>-->
+
+    <header>
+        <h1>Herbstimpressionen</h1>
+        <h2>DREI KÖCHE - DREI HERBSTLICHE MITTAGSMENÜS</h2>
+    </header>
+
+
+    <main>
+
+        <!-- Die drei Köche und ihre Menüs bilden gemeinsam das Grid >
+        section bildet das übergeordnete Element, die articles die Subelemente -->
+
+    <section class="menu-grid">
+
+        <article class="menu">
+
+            <h3>Johann Laufer</h3>
+            <h4>Menü A – Nordischer Herbst</h4>
+
+            <p>
+                <strong>Vorspeise</strong><br>
+                Räucherlachs mit Gurke, grünem Apfel und Wasabi
+            </p>
+
+            <p>
+                <strong>Hauptgang</strong><br>
+                Duett vom Kalb mit Liebstöckel und Wurzelgemüse
+            </p>
+
+            <p>
+                <strong>Dessert</strong><br>
+                Schokoladenmousse
+            </p>
+
+        </article>
+
+
+        <article class="menu">
+
+            <h3>Tim Schmelzer</h3>
+            <h4>Menü B – Kulinarischer Herbstspaziergang</h4>
+
+            <p>
+                <strong>Vorspeise</strong><br>
+                Kürbiscremesuppe mit Kresse
+            </p>
+
+            <p>
+                <strong>Hauptgang</strong><br>
+                Hirschkalbsrücken mit Buchenpilzen und Topinambur
+            </p>
+
+            <p>
+                <strong>Dessert</strong><br>
+                Schokoladen-Gewürzkuchen mit Vanilleeis
+            </p>
+
+        </article>
+
+
+        <article class="menu">
+
+            <h3>Bernd Brosin</h3>
+            <h4>Menü C – Vegetarisches Erntedankfest</h4>
+
+            <p>
+                <strong>Vorspeise</strong><br>
+                Pochierte Schwarzwurzel mit Herbsttrompeten
+            </p>
+
+            <p>
+                <strong>Hauptgang</strong><br>
+                Steirische Kürbissuppe mit Kaiserschoten und Erbsen
+            </p>
+
+            <p>
+                <strong>Dessert</strong><br>
+                Zwetschgen-Topfenknödel mit Quitte und Rahmeis
+            </p>
+
+        </article>
+
+    </section>
+
+
+    <!-- Formular -->
+
+    <section>
+
+        <form action="mailto:auftraggeber@example.de"
+              method="post"
+              enctype="text/plain">
+
+            <h3>Anmeldung zum Mittagsmenü</h3>
+
+
+            <!-- Personendaten -->
+
+            <label for="vname">Vorname:</label><br>
+            <input type="text"
+                   id="vname"
+                   name="Vorname"
+                   required>
+
+            <br><br>
+
+            <label for="nname">Nachname:</label><br>
+            <input type="text"
+                   id="nname"
+                   name="Nachname"
+                   required>
+
+
+            <!-- Eindeutige Menüauswahl (required), Radio-Button-->
+
+            <fieldset>
+
+                <legend>Welches Menü möchten Sie auswählen?</legend>
+
+                <input type="radio"
+                       id="a"
+                       name="Menü"
+                       value="Menü A"
+                       required>
+                <label for="a">Menü A – Nordischer Herbst</label>
+
+                <br>
+
+                <input type="radio"
+                       id="b"
+                       name="Menü"
+                       value="Menü B">
+                <label for="b">Menü B – Kulinarischer Herbstspaziergang</label>
+
+                <br>
+
+                <input type="radio"
+                       id="c"
+                       name="Menü"
+                       value="Menü C">
+                <label for="c">Menü C – Vegetarisches Erntedankfest</label>
+
+                <br>
+
+                <input type="radio"
+                       id="kein"
+                       name="Menü"
+                       value="Keines">
+                <label for="kein">Keines der Menüs</label>
+
+            </fieldset>
+
+
+            <!-- Mehrfachauswahl möglich (CHECKBOX) -->
+
+            <fieldset>
+
+                <legend>Ernährungsbesonderheiten / Unverträglichkeiten</legend>
+
+                <input type="checkbox"
+                       id="vegan"
+                       name="Vegan"
+                       value="ja">
+                <label for="vegan">Vegan</label>
+
+                <br>
+
+                <input type="checkbox"
+                       id="vegetarisch"
+                       name="Vegetarisch"
+                       value="ja">
+                <label for="vegetarisch">Vegetarisch</label>
+
+                <br>
+
+                <input type="checkbox"
+                       id="gluten"
+                       name="Glutenfrei"
+                       value="ja">
+                <label for="gluten">Glutenfrei</label>
+
+                <br>
+
+                <input type="checkbox"
+                       id="laktose"
+                       name="Laktosefrei"
+                       value="ja">
+                <label for="laktose">Laktosefrei</label>
+
+                <br>
+
+                <input type="checkbox"
+                       id="nuesse"
+                       name="Nussallergie"
+                       value="ja">
+                <label for="nuesse">Nussallergie</label>
+
+            </fieldset>
+
+
+            <!-- Freitextfelder, Längenbrenzung 500 Zeichen bei Unvertr.; 1000 bei Mitteilung -->
+
+            <label for="unv">
+                Weitere Unverträglichkeiten oder Besonderheiten:
+            </label>
+
+            <br>
+
+            <textarea id="unv"
+                      name="Weitere_Unverträglichkeiten"
+                      maxlength="500"></textarea>
+
+
+            <br><br>
+
+
+            <label for="mitteilung">
+                Allgemeine Mitteilungen:
+            </label>
+
+            <br>
+
+            <textarea id="mitteilung"
+                      name="Mitteilungen"
+                      maxlength="1000"></textarea>
+
+
+            <br><br>
+
+            <input type="submit" value="E-Mail senden">
+
+        </form>
+
+    </section>
+
+
+
+</main>
+
+    <!--Fußnote für copyright, Impressum (hier nicht notwendig, da offline)>-->
+
+    <footer>
+    <p>&copy; 2026 </p>
+    <p>Studienleistung XX00-PR3-SU1-261231</p>
+</footer>
+
+</body>
+
+</html>
